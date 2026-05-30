@@ -1,0 +1,411 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Autoescuela Florencia | Escuela de Manejo en Lanús Este</title>
+<meta content="Aprendé a manejar con confianza en Autoescuela Florencia. Más de 15 años de experiencia en Lanús con instructores matriculados y clases personalizadas. ¡Consultanos!" name="description">
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f3f3f3",
+                    "background": "#f9f9f9",
+                    "surface-dim": "#dadada",
+                    "tertiary-fixed": "#e4e2e1",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#410002",
+                    "surface": "#f9f9f9",
+                    "secondary-fixed-dim": "#f1c100",
+                    "surface-bright": "#f9f9f9",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "outline": "#926f6b",
+                    "tertiary-container": "#757474",
+                    "on-primary-container": "#fffafa",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f1f1f1",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-fixed-dim": "#ffb4ab",
+                    "inverse-surface": "#2f3131",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed": "#ffe08b",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1a1c1c",
+                    "secondary-container": "#fecb00",
+                    "inverse-primary": "#ffb4ab",
+                    "on-tertiary-container": "#fefbfb",
+                    "on-secondary-fixed-variant": "#584400",
+                    "on-secondary-container": "#6e5700",
+                    "secondary": "#745b00",
+                    "on-primary-fixed-variant": "#93000d",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-variant": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#ffdad6",
+                    "outline-variant": "#e7bdb8",
+                    "on-background": "#1a1c1c",
+                    "surface-tint": "#c00014",
+                    "on-surface-variant": "#5d3f3c",
+                    "primary": "#ba0013",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "tertiary": "#5c5b5b",
+                    "surface-container-highest": "#e2e2e2",
+                    "primary-container": "#e31e24",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "whatsapp": "#25D366"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "stack-lg": "32px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-sm": ["Montserrat"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Navigation Bar -->
+<header class="w-full h-20 bg-surface border-b border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop flex justify-between items-center h-full w-full">
+<div class="text-headline-sm font-headline-sm font-bold text-primary">
+                Autoescuela Florencia
+            </div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#sobre-nosotros">Sobre Nosotros</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#ubicacion">Ubicación</a>
+<a class="ml-4 px-stack-md py-stack-sm bg-whatsapp text-white font-bold rounded-lg hover:opacity-90 transition-all flex items-center gap-2" href="https://wa.me/5491158888149" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                    WhatsApp
+                </a>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface py-20 md:py-32" id="home">
+<div class="max-w-container-max mx-auto px-margin-desktop grid md:grid-cols-2 gap-gutter items-center">
+<div class="z-10">
+<h1 class="font-headline-lg text-headline-lg mb-stack-md text-on-surface leading-tight">
+                        Aprendé a manejar con <span class="text-primary">confianza</span> en Lanús
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-xl">
+                        Más de 15 años formando conductores responsables con instructores matriculados. Brindamos la seguridad que necesitás para tu primera licencia.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-stack-md">
+<a class="inline-flex items-center justify-center gap-3 bg-whatsapp text-white px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform shadow-lg" href="https://wa.me/5491158888149" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+                            CONTACTAR POR WHATSAPP
+                        </a>
+</div>
+</div>
+<div class="relative mt-12 md:mt-0">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container rounded-full opacity-20 blur-3xl"></div>
+<div class="relative rounded-xl overflow-hidden shadow-2xl border-4 border-white">
+<img alt="Autoescuela" class="w-full h-[400px] object-cover" data-alt="A modern driving school vehicle parked in a clean suburban street in Lanús. The car is white with visible professional driving school markings and dual mirrors. The setting is bright and sunny, conveying a professional and safe atmosphere. The overall visual style is corporate and clean with vibrant red and yellow accents reflective of the brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA32WsD4CSc_MXZ_9liNbXmpcT9vX-4ihfiZr6krCRKofRwuf2mmFTFXN-ils88GFacB26iEFwSV6LLGit9_1BaX5jtEbek6gdriJW93H8sSctzh4dkzUeuXeaSGOwSxwgobY0SdRJgax8KquHL1azIi8dTblXF7jcHiLmJKoF9v3kjDPBlF2qoNhd9cPCyt-YZ9OBFsuChanjAg4J9WH1hDqwB3QdKu_lbAGwXda-wdTaAalHl8bb7u39AzpOVC0dIOZOkX16W0xc">
+</div>
+</div>
+</div>
+</section>
+<!-- Stats / Quick Info -->
+<section class="bg-primary py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter text-white text-center">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-bold text-headline-sm">+15 Años</span>
+<span class="text-label-md">De Trayectoria Real</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-bold text-headline-sm">Lanús Este</span>
+<span class="text-label-md">Local Habilitado</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">badge</span>
+<span class="font-bold text-headline-sm">Matriculados</span>
+<span class="text-label-md">Instructores Profesionales</span>
+</div>
+</div>
+</section>
+<!-- Sobre Nosotros -->
+<section class="py-20 bg-white" id="sobre-nosotros">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<div class="flex flex-col gap-6">
+<div class="relative rounded-xl overflow-hidden shadow-xl border border-outline-variant">
+<img alt="Interior de Autoescuela Saavedra" class="w-full h-64 object-cover md:h-72 lg:h-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOIuYIxLfwmBsdS6J0AvmCAxywhkL6e0G5e0fPJl4HGX6Wq6z_ZYW9cA5MVq8JZ-dfS11iJCM15nLICiTr9rJpDLIRnB_1tKhyQkJAaoL4Zz0JRXlN3TFVaHR-5ZwQ8KOsXv5eo75c1eWgpeE1pCdAsfdNys-n0EICO9d0I_mSYSXGs1v94nKXE7y_nEsy8JwwBidX0lfkPfGUcdHb1ZHksHX8vkcTr09V5MTsSuQ7HhaJpDDPsdWSrWQUNcC_L7jW8TMMUJV4LzE">
+</div>
+<div class="bg-white p-6 border-l-4 border-primary">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl flex-shrink-0">location_on</span>
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+                    Contamos con un local habilitado y una trayectoria sólida que nos posiciona como referentes en la zona sur.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-md">Sobre Nosotros</h2>
+<div class="w-16 h-1 bg-secondary-container mb-stack-lg"></div>
+<p class="text-body-lg font-body-lg text-on-surface mb-stack-md">
+                            En <strong>Autoescuela Florencia</strong>, entendemos que aprender a manejar es un paso fundamental hacia tu independencia. Con más de 15 años de trayectoria en Lanús, hemos perfeccionado nuestro método de enseñanza para adaptarnos a cada alumno.
+                        </p>
+<p class="text-body-lg font-body-lg text-on-surface mb-stack-lg">
+                            Nuestra escuela cuenta con local habilitado y personal altamente capacitado, brindando un entorno seguro y profesional para que pierdas el miedo y ganes la técnica necesaria.
+                        </p>
+<div class="bg-surface-container-low p-stack-md border-l-4 border-primary italic">
+                            "Formando conductores responsables para las calles de hoy."
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Servicios - Bento Grid Style -->
+<section class="py-20 bg-surface" id="servicios">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface">Nuestros Servicios</h2>
+<p class="text-body-md text-on-surface-variant mt-stack-sm">Soluciones integrales para tu formación vial</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Service 1 -->
+<div class="bg-white p-stack-lg border border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">directions_car</span>
+<h3 class="font-bold text-xl mb-2">Cursos Prácticos</h3>
+<p class="text-on-surface-variant text-body-md">Clases personalizadas en autos particulares equipados para tu seguridad.</p>
+</div>
+<!-- Service 2 -->
+<div class="bg-white p-stack-lg border border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">menu_book</span>
+<h3 class="font-bold text-xl mb-2">Clases Teóricas</h3>
+<p class="text-on-surface-variant text-body-md">Seguridad vial y normativa vigente para un conocimiento sólido.</p>
+</div>
+<!-- Service 3 -->
+<div class="bg-white p-stack-lg border border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">assignment_turned_in</span>
+<h3 class="font-bold text-xl mb-2">Preparación de Examen</h3>
+<p class="text-on-surface-variant text-body-md">Simulacros y tips específicos para aprobar el examen de manejo.</p>
+</div>
+<!-- Service 4 -->
+<div class="bg-white p-stack-lg border border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">info</span>
+<h3 class="font-bold text-xl mb-2">Asesoramiento</h3>
+<p class="text-on-surface-variant text-body-md">Te guiamos en todo el proceso administrativo para obtener tu licencia.</p>
+</div>
+<!-- Service 5 -->
+<div class="bg-white p-stack-lg border border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">traffic</span>
+<h3 class="font-bold text-xl mb-2">Señales de Tránsito</h3>
+<p class="text-on-surface-variant text-body-md">Reconocimiento profundo de cartelería y prioridades de paso.</p>
+</div>
+<!-- Service 6 -->
+<div class="bg-white p-stack-lg border border-outline-variant hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform">psychology</span>
+<h3 class="font-bold text-xl mb-2">Aprende a Conducir</h3>
+<p class="text-on-surface-variant text-body-md">Clases especiales con paciencia extrema para superar miedos.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Beneficios -->
+<section class="py-20 bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="bg-inverse-surface text-white p-12 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary transform skew-x-12 translate-x-1/2 opacity-20"></div>
+<div class="relative z-10 grid md:grid-cols-3 gap-12 text-center">
+<div>
+<span class="material-symbols-outlined text-secondary-container text-5xl mb-4">favorite</span>
+<h4 class="font-bold text-lg mb-2">Paciencia Infinita</h4>
+<p class="text-surface-variant">Adaptamos el ritmo a tu aprendizaje, sin presiones.</p>
+</div>
+<div>
+<span class="material-symbols-outlined text-secondary-container text-5xl mb-4">school</span>
+<h4 class="font-bold text-lg mb-2">Instructores Matriculados</h4>
+<p class="text-surface-variant">Personal certificado con años de experiencia docente.</p>
+</div>
+<div>
+<span class="material-symbols-outlined text-secondary-container text-5xl mb-4">settings_input_component</span>
+<h4 class="font-bold text-lg mb-2">Doble Comando</h4>
+<p class="text-surface-variant">Vehículos equipados para que el instructor mantenga el control.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reseñas -->
+<section class="py-20 bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-12">
+<h2 class="font-headline-md text-headline-md text-on-surface">Lo que dicen nuestros alumnos</h2>
+</div>
+<div class="flex flex-col gap-gutter items-center">
+<div class="w-full max-w-3xl bg-white p-4 shadow-sm border border-outline-variant">
+<img alt="Reseña 1" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkcJQpNewHFc4mtmxOfh2BsMJeGUmpyc0so1wDgQx2WnXwP8UKZqED1MUmFg2-MrsV1W-28olIclpM15RHsYhAoziUT5Ej5WxT3DmUIAFugPX4npdzkJRg-hyG6DxNylHZ4y9_awTPGoPmSynkphcGobXFCED3lKkeX6gUQq7lj-mYtR9wnXSMYVF1xKMANNHfr_OTwpBrbd_4CoqXF1HI9sQH3eZdRpVOR6lbvSdqs62aYp7OD95V_Oc3bBa324rjT7ho5G2QhwI">
+</div>
+<div class="w-full max-w-3xl bg-white p-4 shadow-sm border border-outline-variant">
+<img alt="Reseña 2" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv-MUaHXd_c7Fahds-2BMesO8lhYspQzTqZ16qtK5mWIsSTFo1UX_wdAhgQLbQ4MOnCYDoygH3gX-ghmT3c7Mrc5_fHLIx5hTjWLvIrBFja6Oy9ZBnJ84PpOUYXJwQ0mW1nTzZamcMe-oeoqWt3Sw_AF10SR4CPq7WlDeiNEFC2y5UUKL_yTt7fNiSImc1Jxhu6gJ_YqqdytJyuDRzEdMXhc_d2Xm24FBcvomboRJGHVMVzyAwHu5IoxwaAnlGYCytWd5nuREY5IM">
+</div>
+<div class="w-full max-w-3xl bg-white p-4 shadow-sm border border-outline-variant">
+<img alt="Reseña 3" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa2hax2yl5eP--GR4tOCDU-8oDOQwqccNkhUFLrERoynmvSwRQMhEImtQ2W3CJmcVEg1-eS5Gz1_zwPx4rKV8jj9Fv_eWUVYeau7XSeQvGq7xGAQE9ahtTc5S2QieC8aYA3LC-uCM3LUXzj6Y7W3Pxz5mALCElVDLBv1g6ZG8eD5GON_7uF1bfujCLWTlA6P8HEQsMIvxkbKXbsSNq75PTX85kNpxC00756HOo1-iUVqsL9k3fztWdmF-I9gQJOOx_QIuPfOJ1bCQ">
+</div>
+</div>
+</div>
+</section>
+<!-- Ubicación y Horarios -->
+<section class="py-20 bg-white" id="ubicacion">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-gutter">
+<div class="space-y-stack-lg">
+<h2 class="font-headline-md text-headline-md text-primary">Nuestra Ubicación</h2>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div>
+<p class="font-bold text-lg">29 de Septiembre 1752, Lanús Este</p>
+<p class="text-on-surface-variant">Atendemos zona de Lanús y alrededores.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-stack-lg border border-outline-variant">
+<h4 class="font-bold text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">schedule</span>
+                                Horarios de Atención
+                            </h4>
+<ul class="space-y-2">
+<li class="flex justify-between border-b border-outline-variant pb-2">
+<span class="">Lunes a Jueves</span>
+<span class="font-bold">08:00 - 16:00 h</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant pb-2">
+<span class="">Viernes</span>
+<span class="font-bold">08:00 - 16:30 h</span>
+</li>
+<li class="flex justify-between">
+<span class="">Sábados</span>
+<span class="font-bold">08:00 - 12:00 h</span>
+</li>
+</ul>
+</div>
+<a class="flex items-center justify-center gap-2 w-full py-4 bg-whatsapp text-white font-bold rounded hover:opacity-90 transition-opacity" href="https://wa.me/5491158888149" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                             CONSULTAR POR WHATSAPP
+                        </a>
+</div>
+<div class="h-[400px] w-full bg-surface-dim border border-outline rounded-lg overflow-hidden">
+<div class="w-full h-full grayscale" data-location="Lanús Este, Argentina" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYmsOyhi4jxkmXfInIwypw1YLVJFJLKA0MLSCQNDzFfRc6saAcStkUOB8mBPLWAvZfaSryN_Z5WlyG1Tqie4CfDXhdEi0b88LkcRtGtyfahMiUnI0EA6EGbtOb-nlP4hD0uIaDgo5dqvrrbfBcyvdQjRFgjuV1SoIPNW3rHcs35jGCxOot2EGLXA4_0IzVOyhUhE-NN6CuzbeJfd5pzhAD4eMkp-YCEzOSauUEEqEZM171-KFetcEgmGMASdLK2GdNOyqpVsbXg_I'); background-size: cover; background-position: center;">
+<div class="w-full h-full flex items-center justify-center bg-black/20">
+<div class="bg-white p-4 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-primary text-4xl">pin_drop</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-stack-lg pb-stack-md bg-inverse-surface border-t-4 border-secondary">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter items-start">
+<div>
+<div class="text-headline-sm font-headline-sm font-bold text-on-primary-container mb-4">
+                    Autoescuela Florencia
+                </div>
+<p class="text-surface-variant text-body-md max-w-xs">
+                    Comprometidos con la educación vial y la seguridad de nuestros futuros conductores en Lanús.
+                </p>
+</div>
+<div>
+<h4 class="text-secondary font-bold mb-4 uppercase text-label-sm">Enlaces Rápidos</h4>
+<ul class="space-y-2">
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#home">Home</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#sobre-nosotros">Sobre Nosotros</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#servicios">Servicios</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#ubicacion">Ubicación</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-secondary font-bold mb-4 uppercase text-label-sm">Contacto</h4>
+<div class="flex items-center gap-2 text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-secondary text-sm">phone</span>
+<span class="text-body-md">+54 9 11 5888-8149</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm">home</span>
+<span class="text-body-md">29 de Septiembre 1752, Lanús Este</span>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-stack-lg pt-stack-md border-t border-on-tertiary-fixed-variant">
+<p class="text-label-sm font-label-sm text-on-surface-variant">
+                © Autoescuela Florencia. Lanús, Buenos Aires.
+            </p>
+</div>
+</footer>
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp-float bg-whatsapp text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center" href="https://wa.me/5491158888149" target="_blank">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+
+
+</body></html>
